@@ -11,6 +11,9 @@ nav_order: 11
 <br>
 
 ##### **2026**
+* **Dec 2026** | <span style="background-color: #e3f2fd; color: #0d47a1; padding: 2px 8px; border-radius: 4px; font-size: 0.85em;">Publication</span>  
+  Published *"A Comparative Study of Hybrid G-LSTM on Time-Series Data"* in the **2026 Cyber Awareness and Research Symposium (CARS) Proceedings**.
+  
 * **Nov 2026** | <span style="background-color: #fff3e0; color: #e65100; padding: 2px 8px; border-radius: 4px; font-size: 0.85em;">Service</span>  
   Served as a Judge for the **Purdue Fall Undergraduate Research Expo**.
   
